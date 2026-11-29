@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" class="auth-checking">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My List — Saved Anime | Animoro</title>
+  <meta name="description" content="Save and manage your favorite anime in your personal Animoro list." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:title" content="My List — Saved Anime | Animoro" />
+  <meta property="og:description" content="Save and manage your favorite anime in your personal Animoro list." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.animoro.in/my-list.html" />
+  <meta name="theme-color" content="#080a0f" />
+  <link rel="canonical" href="https://www.animoro.in/my-list.html" />
+  <link rel="icon" type="image/png" href="/favicon-small.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-logo" aria-label="Animoro Home"><img class="brand-logo-image" src="/animoro-logo-circle.webp" alt="Animoro" width="384" height="384" /></a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/anime-list" class="nav-link">Anime List</a>
+        <a href="/manhwa" class="nav-link">Comics &amp; Webcomics</a>
+        <a href="/upcoming-anime" class="nav-link">Upcoming Anime</a>
+        <a href="/blogs.html" class="nav-link">Articles</a>
+        <a href="/my-list.html" class="nav-link active" aria-current="page">My List</a>
+        <a href="/anime-calendar.html" class="nav-link">Anime Airing Today</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/search.html" class="nav-search-btn" aria-label="Search anime" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer-backdrop" id="mobileBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation">
+    <div class="drawer-header"><img class="brand-logo-image" src="/animoro-logo-circle.webp" alt="Animoro" width="384" height="384" /><button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="/">Home</a>
+      <a href="/anime-list">Anime List</a>
+      <a href="/manhwa">Comics &amp; Webcomics</a>
+      <a href="/upcoming-anime">Upcoming Anime</a>
+      <a href="/blogs.html">Articles</a>
+      <a href="/my-list.html" class="active" aria-current="page">My List</a>
+      <a href="/search.html">Search</a>
+      <a href="/anime-calendar.html">Anime Airing Today</a>
+    </nav>
+  </aside>
+
+  <main class="section-padded">
+    <div class="container">
+      <nav class="site-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>My List</span></nav>
+      <div class="section-header page-heading">
+        <div>
+          <h1 class="section-title">My List</h1>
+          <p class="section-subtitle">Save anime you want to watch later and set in-site reminders for listed airing or release times. Reminders appear here while Animoro is open.</p>
+        </div>
+        <a href="/anime-list" class="btn-outline">Explore Anime</a>
+      </div>
+
+      <p class="my-list-reminder-note" id="myListReminderNote" role="status">Weekly broadcast times are estimates, not episode-specific confirmations. Release reminders are available only when an exact date is listed.</p>
+      <div class="my-list-reminder-notifications" id="animeReminderNotifications" aria-live="polite"></div>
+      <div class="articles-grid anime-card-grid" id="myListContainer" aria-live="polite">
+        <div class="home-loading-state" role="status" aria-label="Loading my list">
+          <span class="home-loading-line"></span>
+          <span class="home-loading-line"></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-bottom"><div>&copy; 2026 Animoro. All rights reserved.</div><a href="/">Back to Homepage</a><div class="footer-credit">Made by <a href="https://softcrafta.in/">Softcrafta</a></div></div></footer>
+  <script type="module" src="/js/my-list-page.js"></script>
+</body>
+</html>

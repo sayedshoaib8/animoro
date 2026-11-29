@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upcoming Anime – Release Dates, New Series &amp; Announcements | Animoro</title>
+  <meta name="description" content="Discover upcoming anime, new series, available release dates, and editor-verified announcements on Animoro." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Upcoming Anime – Release Dates, New Series & Announcements | Animoro" />
+  <meta property="og:description" content="Discover upcoming anime, new series, available release dates, and editor-verified announcements on Animoro." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.animoro.in/upcoming-anime" />
+  <meta property="og:image" content="https://www.animoro.in/animoro-logo-social.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Upcoming Anime – Release Dates, New Series &amp; Announcements | Animoro" />
+  <meta name="twitter:description" content="Discover upcoming anime, new series, available release dates, and editor-verified announcements on Animoro." />
+  <meta name="twitter:image" content="https://www.animoro.in/animoro-logo-social.jpg" />
+  <meta name="theme-color" content="#080a0f" />
+  <link rel="canonical" href="https://www.animoro.in/upcoming-anime" />
+  <link rel="icon" type="image/png" href="/favicon-small.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-logo" aria-label="Animoro Home"><img class="brand-logo-image" src="/animoro-logo-circle.webp" alt="Animoro" width="384" height="384" /></a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/anime-list" class="nav-link">Anime List</a>
+        <a href="/manhwa" class="nav-link">Comics &amp; Webcomics</a>
+        <a href="/upcoming-anime" class="nav-link active" aria-current="page">Upcoming Anime</a>
+        <a href="/blogs.html" class="nav-link">Articles</a>
+        <a href="/my-list.html" class="nav-link">My List</a>
+        <a href="/anime-calendar.html" class="nav-link">Anime Airing Today</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/search.html" class="nav-search-btn" aria-label="Search anime" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" type="button" aria-controls="mobileNavDrawer" aria-expanded="false" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer-backdrop" id="mobileBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation">
+    <div class="drawer-header"><img class="brand-logo-image" src="/animoro-logo-circle.webp" alt="Animoro" width="384" height="384" /><button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="/">Home</a>
+      <a href="/anime-list">Anime List</a>
+      <a href="/manhwa">Comics &amp; Webcomics</a>
+      <a href="/upcoming-anime" class="active" aria-current="page">Upcoming Anime</a>
+      <a href="/blogs.html">Articles</a>
+      <a href="/my-list.html">My List</a>
+      <a href="/search.html">Search</a>
+      <a href="/anime-calendar.html">Anime Airing Today</a>
+    </nav>
+  </aside>
+
+  <main class="section-padded">
+    <div class="container">
+      <nav class="site-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Upcoming Anime</span></nav>
+      <div class="section-header page-heading" id="upcomingPageHeader">
+        <div>
+          <h1 class="section-title">Upcoming Anime</h1>
+          <p class="section-subtitle">Discover the anime coming soon.</p>
+        </div>
+      </div>
+
+      <div id="upcomingDetail" aria-live="polite"></div>
+
+      <div id="upcomingFilters" class="anime-directory-controls" aria-label="Upcoming anime filters">
+        <label class="sr-only" for="upcomingSearchInput">Search upcoming anime</label><input id="upcomingSearchInput" class="form-input" type="search" placeholder="Search upcoming anime..." autocomplete="off" />
+        <select id="upcomingYearFilter" class="form-select">
+          <option value="all">Year: All</option>
+          <option value="2026">2026</option><option value="2027">2027</option><option value="2028">2028</option>
+        </select>
+        <select id="upcomingSeasonFilter" class="form-select">
+          <option value="all">Season: All</option>
+          <option value="Winter">Winter</option>
+          <option value="Spring">Spring</option>
+          <option value="Summer">Summer</option>
+          <option value="Fall">Fall</option>
+        </select>
+        <select id="upcomingTypeFilter" class="form-select">
+          <option value="all">Type: All</option>
+          <option value="TV">TV</option>
+          <option value="Movie">Movie</option>
+          <option value="OVA">OVA</option>
+          <option value="ONA">ONA</option>
+          <option value="Special">Special</option>
+        </select>
+        <select id="upcomingGenreFilter" class="form-select">
+          <option value="all">Genre: All</option>
+          <option value="Action">Action</option>
+          <option value="Fantasy">Fantasy</option>
+          <option value="Comedy">Comedy</option>
+          <option value="Drama">Drama</option>
+          <option value="Adventure">Adventure</option>
+          <option value="Romance">Romance</option>
+          <option value="Mystery">Mystery</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+          <option value="Thriller">Thriller</option>
+        </select>
+        <select id="upcomingSortFilter" class="form-select">
+          <option value="release-date">Sort: Release Date</option>
+          <option value="popularity">Sort: Popularity</option>
+          <option value="rating">Sort: Rating</option>
+          <option value="a-z">Sort: A–Z</option>
+        </select>
+      </div>
+
+      <p class="anime-data-note" id="upcomingDataNote" role="status">Release information is supplied by Tenrai. Exact dates, approximate windows, and unconfirmed announcements are labeled separately.</p>
+      <section id="verifiedUpcomingSection" hidden aria-labelledby="verifiedUpcomingHeading"><div class="section-header"><div><h2 class="section-title" id="verifiedUpcomingHeading">Editor-Managed Announcements</h2><p class="section-subtitle">Updates maintained by the Animoro editorial team, with date confidence shown on each entry.</p></div></div><div class="articles-grid anime-card-grid" id="verifiedUpcomingContainer"></div></section>
+      <section aria-labelledby="upcomingDatabaseHeading"><div class="section-header"><div><h2 class="section-title" id="upcomingDatabaseHeading">Upcoming Anime Database</h2><p class="section-subtitle">Dates are shown only when available from the source.</p></div></div>
+      <div id="upcomingAnimeSections" class="articles-grid anime-card-grid" aria-live="polite" aria-busy="true">
+        <div class="home-loading-state" role="status" aria-label="Loading upcoming anime">
+          <span class="home-loading-line"></span>
+          <span class="home-loading-line"></span>
+        </div>
+      </div>
+      <div class="anime-pagination" id="upcomingPagination" aria-label="Upcoming anime pagination"><button class="btn-outline" id="previousUpcomingBtn" type="button" hidden>Previous</button><span id="upcomingPageStatus" aria-live="polite"></span><button class="btn-outline" id="nextUpcomingBtn" type="button" hidden>Next</button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-bottom"><div>&copy; 2026 Animoro. All rights reserved.</div><a href="/">Back to Homepage</a><div class="footer-credit">Made by <a href="https://softcrafta.in/">Softcrafta</a></div></div></footer>
+  <script type="module" src="/js/upcoming-anime.js"></script>
+</body>
+</html>
